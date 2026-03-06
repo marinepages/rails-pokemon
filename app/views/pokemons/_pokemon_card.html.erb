@@ -1,0 +1,19 @@
+<%= link_to pokemon_path(pokemon), class: "pokemon-card-link" do %>
+
+  <div class="pokemon-card">
+
+    <div class="pokemon-card-img">
+        <%= cl_image_tag pokemon.photo.key %>
+    </div>
+
+      <h3 class="pokemon-name">
+        <%= pokemon.name %>
+      </h3>
+
+      <p class="pokemon-type">
+        <%= pokemon.element_type %>
+      </p>
+
+  </div>
+
+<% end %>

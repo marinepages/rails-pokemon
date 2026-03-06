@@ -1,0 +1,12 @@
+<div class="container-fluid my-3">
+  <%= link_to "← Trainers", :back %>
+  <p class="my-3">
+    <%= @trainer.name %> is going to catch 'em all!
+  </p>
+  <div class="grid-two">
+    <div class="left-content">
+      <%= render "trainer", trainer: @trainer %>
+    </div>
+  </div>
+
+</div>
